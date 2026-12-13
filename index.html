@@ -1,22 +1,54 @@
-<!DOCTYPE html><html lang=en><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content="IE=edge"><meta name=viewport content="width=device-width,initial-scale=1"><link rel=icon href=/favicon.ico><title>Maxime Pocard</title><link rel=stylesheet href="https://fonts.googleapis.com/css?family=Roboto:100,300,400,500,700,900"><link href="https://fonts.googleapis.com/css?family=Archivo" rel=stylesheet><link rel=stylesheet href="https://fonts.googleapis.com/css?family=Material+Icons"><style>#app{
-        margin: 0px;
-        padding: 0px;
+<!doctype html>
+<html lang="fr" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maxime Pocard — Développeur Front-end / Full Stack React & TypeScript</title>
+    <meta
+      name="description"
+      content="Développeur web avec 7 ans d'expérience, spécialisé en React et TypeScript : dashboarding, outils internes, parcours d'achat. Ouvert à un CDI en télétravail ou à Laval / Le Mans."
+    />
+    <meta name="author" content="Maxime Pocard" />
+    <meta name="theme-color" content="#0a0a0f" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="https://maxoudriver.github.io/" />
 
-        font-family: 'Archivo', sans-serif;
-      }
-      h1{
-        font-size: 4em;
-      }
+    <meta property="og:type" content="profile" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:url" content="https://maxoudriver.github.io/" />
+    <meta property="og:title" content="Maxime Pocard — Développeur React & TypeScript" />
+    <meta
+      property="og:description"
+      content="7 ans d'expérience en React et TypeScript sur des applications métier. Ouvert à un CDI en télétravail ou à Laval / Le Mans."
+    />
+    <meta name="twitter:card" content="summary" />
 
-      h2{
-        font-size: 3em;
-        padding: 2%;
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Maxime Pocard",
+        "jobTitle": "Développeur Web Front-end / Full Stack",
+        "url": "https://maxoudriver.github.io/",
+        "address": { "@type": "PostalAddress", "addressRegion": "Mayenne", "addressCountry": "FR" },
+        "knowsAbout": ["React", "TypeScript", "Next.js", "Node.js", "NestJS"],
+        "sameAs": ["https://github.com/MaxouDriver"]
       }
+    </script>
 
-      h3{
-        font-size: 2em;
-      }
-
-      p{
-        font-size: 1.5em;
-      }</style><script src=https://www.gstatic.com/firebasejs/5.8.4/firebase.js></script><link href=/css/app.553f9dda.css rel=preload as=style><link href=/css/chunk-vendors.65f65ace.css rel=preload as=style><link href=/js/app.a9b05761.js rel=preload as=script><link href=/js/chunk-vendors.acc10366.js rel=preload as=script><link href=/css/chunk-vendors.65f65ace.css rel=stylesheet><link href=/css/app.553f9dda.css rel=stylesheet></head><body><noscript><strong>We're sorry but portfolio doesn't work properly without JavaScript enabled. Please enable it to continue.</strong></noscript><div id=app></div><script src=/js/chunk-vendors.acc10366.js></script><script src=/js/app.a9b05761.js></script></body></html>
+    <!-- Applique le thème avant le premier rendu pour éviter le flash -->
+    <script>
+      try {
+        var t = localStorage.getItem('theme')
+        if (t === 'light' || (!t && matchMedia('(prefers-color-scheme: light)').matches)) {
+          document.documentElement.classList.remove('dark')
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Ce portfolio nécessite JavaScript. Contact : pocard.maxime@gmail.com</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

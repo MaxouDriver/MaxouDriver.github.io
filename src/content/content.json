@@ -1,0 +1,346 @@
+{
+  "profile": {
+    "name": "Maxime Pocard",
+    "role": "Développeur Web Front-end / Full Stack",
+    "headline": "J'aide les équipes produit à construire des applications métier rapides et maintenables — dashboards, outils internes, parcours d'achat — en React et TypeScript.",
+    "location": "Mayenne (53)",
+    "availability": "Ouvert à un CDI — télétravail ou Laval / Le Mans",
+    "email": "pocard.maxime@gmail.com",
+    "linkedin": "",
+    "github": "https://github.com/MaxouDriver",
+    "cv": "/cv/Maxime-Pocard-CV-2026.pdf",
+    "avatar": ""
+  },
+  "sections": {
+    "about": "Du lycée à la dataviz : un parcours guidé par la curiosité.",
+    "experience": "7 ans à construire des applications métier en React.",
+    "stack": "TypeScript de bout en bout, du composant à l'API.",
+    "projects": "Projets personnels et d'études, d'Android au web.",
+    "education": "Formation & au-delà du code.",
+    "contact": "Un poste React / TypeScript à pourvoir ? Parlons-en.",
+    "contactText": "Je recherche un CDI en télétravail, ou sur site à Laval ou au Mans, sur des projets front-end ou full stack TypeScript. Le plus simple : un email."
+  },
+  "bio": {
+    "paragraphs": [
+      "Passionné par le développement depuis le lycée, j'ai commencé la programmation en autodidacte en parallèle de mes cours. Après un DUT Informatique à Laval et une licence à l'Université du Maine, j'ai poursuivi avec un mastère en alternance chez Capgemini.",
+      "Depuis 2021, je travaille chez Biron sur une application de dashboarding et de visualisation de données en React et TypeScript. J'interviens du développement de fonctionnalités au refactoring et à l'optimisation des performances, en lien direct avec l'équipe produit, avec un vrai souci de la qualité : tests, Storybook, CI/CD.",
+      "Curieux et polyvalent, je cherche aujourd'hui un CDI sur des projets front-end ou full stack TypeScript (Node.js, NestJS), en télétravail ou sur site à Laval ou au Mans."
+    ],
+    "highlights": [
+      {
+        "value": "7 ans",
+        "label": "d'expérience, dont 2 en alternance"
+      },
+      {
+        "value": "5 ans",
+        "label": "sur une app de dataviz React / TS"
+      },
+      {
+        "value": "Bac+5",
+        "label": "Mastère ingénierie web & mobile"
+      }
+    ]
+  },
+  "experiences": [
+    {
+      "role": "Développeur web front-end React",
+      "company": "Biron",
+      "location": "Paris",
+      "period": "2021 — aujourd'hui",
+      "duration": "5 ans",
+      "type": "CDI",
+      "highlights": [
+        "Maintenance évolutive d'une application web de dashboarding et de visualisation de données en React et TypeScript.",
+        "Développement de nouvelles fonctionnalités et amélioration de l'UI/UX en collaboration avec l'équipe produit.",
+        "Refactoring du code existant et optimisation des performances front-end.",
+        "Qualité logicielle : tests unitaires (Jest) et end-to-end (Playwright), documentation des composants avec Storybook, CI/CD sous GitHub Actions.",
+        "Développement assisté par IA au quotidien avec Claude Code."
+      ],
+      "stack": [
+        "React",
+        "TypeScript",
+        "Jest",
+        "Playwright",
+        "Storybook",
+        "GitHub Actions"
+      ]
+    },
+    {
+      "role": "Développeur full stack",
+      "company": "Capgemini",
+      "location": "Paris",
+      "period": "2019 — 2021",
+      "duration": "2 ans",
+      "type": "Alternance",
+      "highlights": [
+        "Évolution d'une application interne de formation en React.",
+        "Refonte complète du back-end : migration de Java vers Next.js.",
+        "Développement d'un parcours d'achat client en React et Express.js (Node.js)."
+      ],
+      "stack": [
+        "React",
+        "Next.js",
+        "Node.js",
+        "Express.js",
+        "Java"
+      ]
+    },
+    {
+      "role": "Développeur GED",
+      "company": "Beotic",
+      "location": "Nantes",
+      "period": "2018",
+      "duration": "3 mois",
+      "type": "Stage",
+      "highlights": [
+        "Conception et réalisation d'un POC de gestion électronique de documents (GED) en JavaScript, avec back-end Java."
+      ],
+      "stack": [
+        "JavaScript",
+        "Java"
+      ]
+    }
+  ],
+  "stack": [
+    {
+      "name": "Front-end",
+      "items": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "Vue.js",
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "Storybook"
+      ]
+    },
+    {
+      "name": "Back-end",
+      "items": [
+        "Node.js",
+        "NestJS",
+        "Express.js",
+        "Java",
+        "API REST"
+      ]
+    },
+    {
+      "name": "Tests",
+      "items": [
+        "Jest",
+        "Playwright"
+      ]
+    },
+    {
+      "name": "Données & mobile",
+      "items": [
+        "PostgreSQL",
+        "Firebase",
+        "Flutter"
+      ]
+    },
+    {
+      "name": "CI/CD & outils",
+      "items": [
+        "GitHub Actions",
+        "Docker",
+        "Git",
+        "IntelliJ IDEA",
+        "Claude Code"
+      ]
+    },
+    {
+      "name": "Savoir-faire",
+      "items": [
+        "Dashboarding & dataviz",
+        "UI/UX",
+        "Refactoring",
+        "Performance",
+        "Migration d'architecture",
+        "Travail avec le produit"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Discover",
+      "description": "Réseau social orienté vers le tourisme.",
+      "full_description": "Discover est une application Android (avec un serveur Node.JS en RestAPI), de type réseau social, basée sur le tourisme. Elle a été développée avec quatre autres personnes lors d'un projet tuteuré. <br/> Le but de cette application est de permettre aux utilisateurs de découvrir des lieux ou activités, près de notre position ou d'un lieu défini.<br/>Mais on peut aussi en faire découvrir à d'autres utilisateurs en postant simplement une photo, une description et différents tags pour identifier le type de lieu/activité.<br/>Les utilisateurs peuvent visualiser autour de leur position, avec ou sans filtres les lieux/activités, ils peuvent les liker et/ou poster un commentaire. De plus, une carte avec toutes les publications est présente. Chaque utilisateur à la possibilité de suivre des personnes afin de voir leurs publications dans un fil d'actualité dédié.",
+      "context": "Projet tuteuré",
+      "stack": [
+        "Android",
+        "Node.js",
+        "MySQL"
+      ],
+      "icon": "compass",
+      "screens": []
+    },
+    {
+      "title": "Simracing Manager",
+      "description": "Site d'organisation d'événements de simracing.",
+      "full_description": "Simracing Manager est une plateforme en ligne (Site Web), permettant de gérer des événements de simracing. Chaque joueur peut créer un compte sur la plateforme et ainsi avoir accès à la création d'évènements ou rejoindre ceux déjà existants, etc. Chaque course rapporte de l'expérience aux joueurs ce qui permet de leur donner accès à des évènements classés.",
+      "context": "Projet d'études",
+      "stack": [
+        "React",
+        "Node.js",
+        "MongoDB"
+      ],
+      "icon": "flag",
+      "screens": []
+    },
+    {
+      "title": "Cryptochat",
+      "description": "Messagerie instantanée cryptée, selon l'utilisateur.",
+      "full_description": "CryptoChat est une application Android développée avec un ami. Elle permet de pouvoir converser dans des salons de chat, de manière totalement sécurisée.<br/>En effet chaque salon possède une clé de cryptage définie par le créateur, mais l'avantage de CryptoChat c'est que cette clé n'est jamais stockée.<br/>Lors de la création du salon, la clé est demandée, mais dans le seul but de pouvoir crypter 'You find the key' afin que lorsque les autres utilisateurs vont saisir la clé, qu'ils puissent savoir s'ils ont la bonne clé ou pas.<br/>Un utilisateur peut donc écrire dans un salon avec une clé incorrecte, mais son message ne sera pas crypté de la même manière que les autres, qui ne pourront donc comprendre son message.",
+      "context": "Projet personnel",
+      "stack": [
+        "Android",
+        "Firebase"
+      ],
+      "icon": "lock",
+      "screens": []
+    },
+    {
+      "title": "Farming Simulator",
+      "description": "Logiciel de gestion d'une entreprise de travaux agricoles.",
+      "full_description": "Ce projet a été réalisé avec quatre autres personnes lors d'un projet tuteuré (sujet imposé). Le but étant de créer un logiciel de gestion d'une entreprise de travaux agricoles.<br/>Différentes fonctionnalités sont présentes, comme notamment la gestion des machines agricoles, des champs, attribuer une machine à un champ ou encore le calcul d'itinéraires.<br/>Ce logiciel a été réalisé avec JavaFX et possède une base de données MySQL",
+      "context": "Projet tuteuré",
+      "stack": [
+        "Java",
+        "MySQL"
+      ],
+      "icon": "tractor",
+      "screens": []
+    },
+    {
+      "title": "TL Lovers",
+      "description": "Site d'une team de drift, permettant de visualiser les données rapportées d'un serveur de jeu.",
+      "full_description": "TL Lovers est un site web que j'ai réalisé pour une équipe de drift en simracing, dont je faisais partie. Un des membres du groupe étant un développeur logiciel, il avait réalisé un serveur de jeu permettant de collecter plusieurs informations, j'ai donc été chargé de réaliser un site web permettant de visualiser ces informations.",
+      "context": "Projet personnel",
+      "stack": [
+        "HTML/CSS",
+        "Node.js",
+        "SQLite"
+      ],
+      "icon": "gauge",
+      "screens": []
+    },
+    {
+      "title": "Multimedia Screen",
+      "description": "Site web permettant de contrôler un écran a distance.",
+      "full_description": "Multimedia screen est un site web me permettant de donner une utilité à un vieil écran. L'objectif est de pouvoir afficher du contenu et de pouvoir le contrôler sans avoir besoin de clavier souris. Pour l'instant, l'écran est contrôlable à l'aide d'une API REST, mais l'objectif est de réaliser une application google assistant, pour pouvoir le contrôler à la voix.",
+      "context": "Projet personnel",
+      "stack": [
+        "Angular",
+        "Node.js"
+      ],
+      "icon": "monitor",
+      "repo": "https://github.com/MaxouDriver/multimedia-screen",
+      "screens": []
+    },
+    {
+      "title": "E36 Compact Project",
+      "description": "Site web permettant de suivre mon projet de voiture.",
+      "full_description": "E36 project est un site web que j'ai réalisé pour me permettre de suivre à la lettre ma voiture. Que ce soit à propos des choses à faire dessus, la liste des choses qui ont été faites, mais aussi pour respecter parfaitement l'entretien de celle-ci. Une partie entretien me permet de renseigner le kilométrage auquel il a été fait et de m'indiquer dans combien de temps il faudra effectuer le prochain. Une dernière partie, me permet de stocker les données liées à la géométrie de la voiture.",
+      "context": "Projet personnel",
+      "stack": [
+        "Vue.js",
+        "Node.js",
+        "MySQL"
+      ],
+      "icon": "car",
+      "screens": []
+    },
+    {
+      "title": "Car Research",
+      "description": "Site permettant de m'aider dans la recherche de voitures ou de pièces.",
+      "full_description": "Car research est un site qui a pour vocation d'aider les passionnés de voiture, à rechercher un type de voiture précis, ou des pièces précises sur leboncoin (et par la suite éventuellement d'autres sources). En effet leboncoin ne comporte pas assez de filtre pour effectuer une recherche précise. Avec ce site on peut rechercher une voiture par la taille de son moteur, sa puissance etc.. Le site permet aussi de tenir l'utilisateur au courant à l'aide d'alertes par email.",
+      "context": "Projet personnel",
+      "stack": [
+        "React",
+        "Node.js",
+        "MySQL"
+      ],
+      "icon": "search",
+      "screens": []
+    },
+    {
+      "title": "Trajmaster",
+      "description": "Jeu Android lié aux trajectoires.",
+      "full_description": "Trajmaster est un jeu réalisé dans le cadre de mon DUT informatique, lors du module de programmation mobile. C'est un jeu, qui a pour objectif de mettre une balle dans un trou, des obstacles sont dans le passage, c'est pour cela qu'il faut trouver la bonne trajectoire, en faisant rebondir la balle sur les murs pour atteindre l'objectif. Les scores sont sauvegardés pour permettre de faire un classement.",
+      "context": "DUT Informatique",
+      "stack": [
+        "Android",
+        "Firebase"
+      ],
+      "icon": "target",
+      "screens": []
+    },
+    {
+      "title": "Tree and Tents",
+      "description": "Version améliorée du jeu Tree and Tents.",
+      "full_description": "Ce projet est réalisé avec quatre autres personnes lors d'un projet dans le cadre de la licence 3 informatique du Mans. Le but étant de créer un jeu de \"Arbre et tentes\" et de lui ajouter un système d'aide, ainsi que d'autres fonctionnalités.",
+      "context": "Licence 3 informatique",
+      "stack": [
+        "Ruby",
+        "SQLite"
+      ],
+      "icon": "tent",
+      "screens": []
+    },
+    {
+      "title": "ParisGO",
+      "description": "Application web pour le tourisme à Paris.",
+      "full_description": "Application web réalisée dans le cadre d'un module d'architecture web. L'objectif était de réaliser une application simple page, qui repose sur l'utilisation de plusieurs API.",
+      "context": "Mastère — architecture web",
+      "stack": [
+        "Vue.js",
+        "Node.js",
+        "Firebase"
+      ],
+      "icon": "landmark",
+      "repo": "https://github.com/MaxouDriver/ProjetArchiWeb",
+      "screens": []
+    }
+  ],
+  "education": [
+    {
+      "degree": "Mastère Ingénierie web et mobile (Bac+5)",
+      "school": "IIM — La Défense",
+      "period": "2019 — 2021",
+      "note": "En alternance chez Capgemini"
+    },
+    {
+      "degree": "Licence informatique",
+      "school": "Université du Maine — Le Mans",
+      "period": "2018 — 2019"
+    },
+    {
+      "degree": "DUT Informatique",
+      "school": "IUT de Laval",
+      "period": "2016 — 2018"
+    },
+    {
+      "degree": "Baccalauréat scientifique, option SI",
+      "school": "Lycée Sainte-Croix — Le Mans",
+      "period": "2016"
+    }
+  ],
+  "languages": [
+    {
+      "name": "Français",
+      "level": "Langue maternelle"
+    },
+    {
+      "name": "Anglais",
+      "level": "Professionnel — TOEIC 815"
+    }
+  ],
+  "interests": [
+    "Bâtiment et énergies",
+    "Automobile et moto",
+    "Mécanique",
+    "Soudure"
+  ]
+}

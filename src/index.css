@@ -1,0 +1,114 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'Geist Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'Geist Mono Variable', ui-monospace, monospace;
+
+  --color-bg: var(--bg);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-card: var(--card);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-fg: var(--accent-fg);
+  --color-accent-soft: var(--accent-soft);
+
+  --animate-pulse-dot: pulse-dot 2s ease-in-out infinite;
+
+  @keyframes pulse-dot {
+    0%, 100% { box-shadow: 0 0 0 0 color-mix(in oklab, currentColor 50%, transparent); }
+    50% { box-shadow: 0 0 0 5px transparent; }
+  }
+}
+
+:root {
+  --bg: #fafafa;
+  --fg: #0b0b12;
+  --muted: #5d5d6e;
+  --card: #ffffff;
+  --line: rgb(10 10 20 / 0.09);
+  --accent: #7a2ff0;
+  --accent-fg: #ffffff;
+  --accent-soft: rgb(140 67 255 / 0.1);
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #09090d;
+  --fg: #ececf1;
+  --muted: #9b9bad;
+  --card: #111117;
+  --line: rgb(255 255 255 / 0.08);
+  --accent: #b08aff;
+  --accent-fg: #0b0b12;
+  --accent-soft: rgb(140 67 255 / 0.14);
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+::selection {
+  background: #8c43ff;
+  color: #fff;
+}
+
+/* Halo + grille discrète derrière le hero */
+.hero-bg {
+  background:
+    radial-gradient(60rem 30rem at 50% -10%, rgb(140 67 255 / 0.22), transparent 70%),
+    radial-gradient(30rem 20rem at 90% 10%, rgb(56 189 248 / 0.08), transparent 70%);
+}
+.grid-bg {
+  background-image:
+    linear-gradient(var(--line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, #000 30%, transparent 75%);
+}
+
+/* Apparition au scroll */
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.7s cubic-bezier(0.2, 0.7, 0.2, 1), transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
+
+/* Contenu HTML des descriptions de projets */
+.prose-lite a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.prose-lite ul { list-style: disc; padding-left: 1.25rem; }
+.prose-lite p + p { margin-top: 0.75rem; }
+
+dialog::backdrop {
+  background: rgb(0 0 0 / 0.6);
+  backdrop-filter: blur(6px);
+}
+dialog[open] { animation: dialog-in 0.25s cubic-bezier(0.2, 0.7, 0.2, 1); }
+@keyframes dialog-in {
+  from { opacity: 0; transform: translateY(12px) scale(0.98); }
+}
+
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
