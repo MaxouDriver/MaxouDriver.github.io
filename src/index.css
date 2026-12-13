@@ -98,7 +98,8 @@ body {
 
 /* Contenu HTML des descriptions de projets */
 .prose-lite a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
-.prose-lite ul { list-style: disc; padding-left: 1.25rem; }
+.prose-lite ul { list-style: disc; padding-left: 1.25rem; margin-top: 0.75rem; }
+.prose-lite li + li { margin-top: 0.35rem; }
 .prose-lite p + p { margin-top: 0.75rem; }
 
 dialog::backdrop {

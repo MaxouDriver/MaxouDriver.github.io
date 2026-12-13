@@ -15,7 +15,7 @@
     "about": "Du lycée à la dataviz : un parcours guidé par la curiosité.",
     "experience": "7 ans à construire des applications métier en React.",
     "stack": "TypeScript de bout en bout, du composant à l'API.",
-    "projects": "Projets personnels et d'études, d'Android au web.",
+    "projects": "Projets récents, entre TypeScript, data et énergie.",
     "education": "Formation & au-delà du code.",
     "contact": "Un poste React / TypeScript à pourvoir ? Parlons-en.",
     "contactText": "Je recherche un CDI en télétravail, ou sur site à Laval ou au Mans, sur des projets front-end ou full stack TypeScript. Le plus simple : un email."
@@ -164,144 +164,71 @@
   ],
   "projects": [
     {
-      "title": "Discover",
-      "description": "Réseau social orienté vers le tourisme.",
-      "full_description": "Discover est une application Android (avec un serveur Node.JS en RestAPI), de type réseau social, basée sur le tourisme. Elle a été développée avec quatre autres personnes lors d'un projet tuteuré. <br/> Le but de cette application est de permettre aux utilisateurs de découvrir des lieux ou activités, près de notre position ou d'un lieu défini.<br/>Mais on peut aussi en faire découvrir à d'autres utilisateurs en postant simplement une photo, une description et différents tags pour identifier le type de lieu/activité.<br/>Les utilisateurs peuvent visualiser autour de leur position, avec ou sans filtres les lieux/activités, ils peuvent les liker et/ou poster un commentaire. De plus, une carte avec toutes les publications est présente. Chaque utilisateur à la possibilité de suivre des personnes afin de voir leurs publications dans un fil d'actualité dédié.",
-      "context": "Projet tuteuré",
-      "stack": [
-        "Android",
-        "Node.js",
-        "MySQL"
-      ],
-      "icon": "compass",
-      "screens": []
-    },
-    {
-      "title": "Simracing Manager",
-      "description": "Site d'organisation d'événements de simracing.",
-      "full_description": "Simracing Manager est une plateforme en ligne (Site Web), permettant de gérer des événements de simracing. Chaque joueur peut créer un compte sur la plateforme et ainsi avoir accès à la création d'évènements ou rejoindre ceux déjà existants, etc. Chaque course rapporte de l'expérience aux joueurs ce qui permet de leur donner accès à des évènements classés.",
-      "context": "Projet d'études",
+      "title": "Quipu",
+      "description": "Application full stack de gestion de vie : dépenses, budget, travaux, patrimoine et investissements réunis dans une seule base.",
+      "full_description": "<p>Quipu réunit dans une seule application plusieurs outils que j'avais construits séparément : suivi des dépenses, budget, carnet de travaux, patrimoine et investissements. Chaque domaine est un module métier indépendant, branché sur un socle commun (base de données, API, composants d'interface).</p><ul><li>Front-end React 19 avec React Router, TanStack Query et Recharts ; API Hono en TypeScript.</li><li>Base SQLite avec Drizzle ORM : schéma typé, migrations versionnées, contraintes testées avec Vitest.</li><li>Frontières entre modules vérifiées automatiquement par des règles ESLint.</li><li>Reprise des anciennes applications par un import suivi d'un rapport de validation qui recompare les données.</li><li>Auto-hébergée avec Docker : tâches planifiées et sauvegardes chiffrées chaque nuit.</li></ul>",
+      "context": "Projet personnel",
+      "year": "2026",
+      "icon": "layers",
+      "screens": [],
       "stack": [
         "React",
-        "Node.js",
-        "MongoDB"
-      ],
-      "icon": "flag",
-      "screens": []
+        "TypeScript",
+        "Hono",
+        "SQLite",
+        "Drizzle",
+        "TanStack Query",
+        "Vitest",
+        "Docker"
+      ]
     },
     {
-      "title": "Cryptochat",
-      "description": "Messagerie instantanée cryptée, selon l'utilisateur.",
-      "full_description": "CryptoChat est une application Android développée avec un ami. Elle permet de pouvoir converser dans des salons de chat, de manière totalement sécurisée.<br/>En effet chaque salon possède une clé de cryptage définie par le créateur, mais l'avantage de CryptoChat c'est que cette clé n'est jamais stockée.<br/>Lors de la création du salon, la clé est demandée, mais dans le seul but de pouvoir crypter 'You find the key' afin que lorsque les autres utilisateurs vont saisir la clé, qu'ils puissent savoir s'ils ont la bonne clé ou pas.<br/>Un utilisateur peut donc écrire dans un salon avec une clé incorrecte, mais son message ne sera pas crypté de la même manière que les autres, qui ne pourront donc comprendre son message.",
+      "title": "Simulateur de rénovation énergétique",
+      "description": "Moteur de calcul du DPE en TypeScript et simulateur de travaux, pilotable depuis Claude grâce à un serveur MCP.",
+      "full_description": "<p>Un moteur qui implémente en TypeScript la méthode réglementaire de calcul du DPE (3CL-DPE 2021) : à partir de la description d'un logement (parois, menuiseries, ventilation, chauffage, eau chaude), il calcule les consommations, les émissions et les étiquettes énergie et climat.</p><ul><li>Calcul pur, sans entrée/sortie, avec une validation stricte des données d'entrée par Zod.</li><li>Tests Jest sur un DPE réel de référence.</li><li>Simulateur en ligne de commande : effet de travaux (isolation, fenêtres, pompe à chaleur, panneaux solaires) sur l'étiquette et sur la facture, avec des données climatiques et solaires (Open-Meteo, NASA POWER).</li><li>Serveur MCP : on importe un DPE, puis on pose ses questions à Claude (« et si je remplace la chaudière par une pompe à chaleur ? ») pour comparer les scénarios.</li></ul>",
       "context": "Projet personnel",
+      "year": "2025 — 2026",
+      "icon": "house",
+      "screens": [],
       "stack": [
-        "Android",
-        "Firebase"
-      ],
-      "icon": "lock",
-      "screens": []
-    },
-    {
-      "title": "Farming Simulator",
-      "description": "Logiciel de gestion d'une entreprise de travaux agricoles.",
-      "full_description": "Ce projet a été réalisé avec quatre autres personnes lors d'un projet tuteuré (sujet imposé). Le but étant de créer un logiciel de gestion d'une entreprise de travaux agricoles.<br/>Différentes fonctionnalités sont présentes, comme notamment la gestion des machines agricoles, des champs, attribuer une machine à un champ ou encore le calcul d'itinéraires.<br/>Ce logiciel a été réalisé avec JavaFX et possède une base de données MySQL",
-      "context": "Projet tuteuré",
-      "stack": [
-        "Java",
-        "MySQL"
-      ],
-      "icon": "tractor",
-      "screens": []
-    },
-    {
-      "title": "TL Lovers",
-      "description": "Site d'une team de drift, permettant de visualiser les données rapportées d'un serveur de jeu.",
-      "full_description": "TL Lovers est un site web que j'ai réalisé pour une équipe de drift en simracing, dont je faisais partie. Un des membres du groupe étant un développeur logiciel, il avait réalisé un serveur de jeu permettant de collecter plusieurs informations, j'ai donc été chargé de réaliser un site web permettant de visualiser ces informations.",
-      "context": "Projet personnel",
-      "stack": [
-        "HTML/CSS",
+        "TypeScript",
         "Node.js",
-        "SQLite"
-      ],
-      "icon": "gauge",
-      "screens": []
+        "Zod",
+        "Jest",
+        "MCP"
+      ]
     },
     {
-      "title": "Multimedia Screen",
-      "description": "Site web permettant de contrôler un écran a distance.",
-      "full_description": "Multimedia screen est un site web me permettant de donner une utilité à un vieil écran. L'objectif est de pouvoir afficher du contenu et de pouvoir le contrôler sans avoir besoin de clavier souris. Pour l'instant, l'écran est contrôlable à l'aide d'une API REST, mais l'objectif est de réaliser une application google assistant, pour pouvoir le contrôler à la voix.",
-      "context": "Projet personnel",
+      "title": "Radiator Orchestrator",
+      "description": "Intégration Home Assistant qui orchestre des radiateurs électriques selon Tempo EDF, les absences, un budget de puissance et le solaire.",
+      "full_description": "<p>Une intégration Home Assistant, installable via HACS, qui joue le chef d'orchestre au-dessus de Versatile Thermostat : elle décide de la consigne de chaque pièce et de la puissance que les radiateurs peuvent utiliser ensemble.</p><ul><li>Prise en compte des jours Tempo EDF (consigne réduite les jours rouges, préchauffage en heures creuses), de la nuit, des absences et d'une pompe à chaleur prioritaire.</li><li>Budget de puissance lissé en heures pleines, pour que la production solaire et la batterie suivent.</li><li>Chaque décision est expliquée : une consigne et une raison par pièce.</li><li>Moteur de décision indépendant de Home Assistant, testé avec pytest ; mode observation par défaut, sans toucher aux thermostats.</li></ul>",
+      "context": "Projet open source",
+      "year": "2026",
+      "icon": "thermometer",
+      "screens": [],
       "stack": [
-        "Angular",
-        "Node.js"
+        "Python",
+        "Home Assistant",
+        "HACS",
+        "pytest"
       ],
-      "icon": "monitor",
-      "repo": "https://github.com/MaxouDriver/multimedia-screen",
-      "screens": []
+      "repo": "https://github.com/MaxouDriver/radiator-orchestrator"
     },
     {
-      "title": "E36 Compact Project",
-      "description": "Site web permettant de suivre mon projet de voiture.",
-      "full_description": "E36 project est un site web que j'ai réalisé pour me permettre de suivre à la lettre ma voiture. Que ce soit à propos des choses à faire dessus, la liste des choses qui ont été faites, mais aussi pour respecter parfaitement l'entretien de celle-ci. Une partie entretien me permet de renseigner le kilométrage auquel il a été fait et de m'indiquer dans combien de temps il faudra effectuer le prochain. Une dernière partie, me permet de stocker les données liées à la géométrie de la voiture.",
-      "context": "Projet personnel",
+      "title": "DealDish",
+      "description": "Optimiseur de courses : des menus de la semaine sous budget, construits à partir des promotions de plusieurs enseignes.",
+      "full_description": "<p>Chaque semaine, DealDish collecte les promotions de plusieurs enseignes, les compare aux prix habituels et propose trois variantes de menus complets sous le budget fixé, avec la liste de courses par magasin et le plan de batch cooking.</p><ul><li>Pipeline en étapes : collecte, normalisation, comparaison, planification, rendu.</li><li>Planification par programmation linéaire (PuLP, solveur HiGHS) sous contraintes : budget, allergènes, nutrition, stock disponible.</li><li>Collecte avec httpx et Playwright, modèles validés par Pydantic, interface en ligne de commande Typer.</li><li>Entièrement déterministe, sans clé d'API, testable hors ligne.</li></ul>",
+      "context": "Projet personnel · en cours",
+      "year": "2026",
+      "icon": "cart",
+      "screens": [],
       "stack": [
-        "Vue.js",
-        "Node.js",
-        "MySQL"
-      ],
-      "icon": "car",
-      "screens": []
-    },
-    {
-      "title": "Car Research",
-      "description": "Site permettant de m'aider dans la recherche de voitures ou de pièces.",
-      "full_description": "Car research est un site qui a pour vocation d'aider les passionnés de voiture, à rechercher un type de voiture précis, ou des pièces précises sur leboncoin (et par la suite éventuellement d'autres sources). En effet leboncoin ne comporte pas assez de filtre pour effectuer une recherche précise. Avec ce site on peut rechercher une voiture par la taille de son moteur, sa puissance etc.. Le site permet aussi de tenir l'utilisateur au courant à l'aide d'alertes par email.",
-      "context": "Projet personnel",
-      "stack": [
-        "React",
-        "Node.js",
-        "MySQL"
-      ],
-      "icon": "search",
-      "screens": []
-    },
-    {
-      "title": "Trajmaster",
-      "description": "Jeu Android lié aux trajectoires.",
-      "full_description": "Trajmaster est un jeu réalisé dans le cadre de mon DUT informatique, lors du module de programmation mobile. C'est un jeu, qui a pour objectif de mettre une balle dans un trou, des obstacles sont dans le passage, c'est pour cela qu'il faut trouver la bonne trajectoire, en faisant rebondir la balle sur les murs pour atteindre l'objectif. Les scores sont sauvegardés pour permettre de faire un classement.",
-      "context": "DUT Informatique",
-      "stack": [
-        "Android",
-        "Firebase"
-      ],
-      "icon": "target",
-      "screens": []
-    },
-    {
-      "title": "Tree and Tents",
-      "description": "Version améliorée du jeu Tree and Tents.",
-      "full_description": "Ce projet est réalisé avec quatre autres personnes lors d'un projet dans le cadre de la licence 3 informatique du Mans. Le but étant de créer un jeu de \"Arbre et tentes\" et de lui ajouter un système d'aide, ainsi que d'autres fonctionnalités.",
-      "context": "Licence 3 informatique",
-      "stack": [
-        "Ruby",
-        "SQLite"
-      ],
-      "icon": "tent",
-      "screens": []
-    },
-    {
-      "title": "ParisGO",
-      "description": "Application web pour le tourisme à Paris.",
-      "full_description": "Application web réalisée dans le cadre d'un module d'architecture web. L'objectif était de réaliser une application simple page, qui repose sur l'utilisation de plusieurs API.",
-      "context": "Mastère — architecture web",
-      "stack": [
-        "Vue.js",
-        "Node.js",
-        "Firebase"
-      ],
-      "icon": "landmark",
-      "repo": "https://github.com/MaxouDriver/ProjetArchiWeb",
-      "screens": []
+        "Python",
+        "Playwright",
+        "PuLP",
+        "Pydantic",
+        "pytest"
+      ]
     }
   ],
   "education": [

@@ -14,13 +14,13 @@ export default function App() {
 
   return (
     <>
-      <Nav name={c.profile.name} />
+      <Nav name={c.profile.name} hasProjects={c.projects.length > 0} />
       <main>
         <Hero profile={c.profile} />
         <About bio={c.bio} title={s.about} />
         <Experience items={c.experiences} title={s.experience} />
         <Stack groups={c.stack} title={s.stack} />
-        <Projects items={c.projects} title={s.projects} />
+        {c.projects.length > 0 && <Projects items={c.projects} title={s.projects} />}
         <Education education={c.education} languages={c.languages} interests={c.interests} title={s.education} />
         <Contact profile={c.profile} title={s.contact} text={s.contactText} />
       </main>

@@ -62,7 +62,8 @@ npx firebase-tools database:update / src/content/content.json --project portfoli
 
 Chaque projet a une vignette : une icône sur un dégradé, choisie par le champ `icon`
 (`compass`, `flag`, `lock`, `tractor`, `gauge`, `monitor`, `car`, `search`, `target`, `tent`,
-`landmark`, `code`, `smartphone`, `globe`, `gamepad`, `database`, `chart`, `message`, `wrench` —
+`landmark`, `code`, `smartphone`, `globe`, `gamepad`, `database`, `chart`, `message`, `wrench`,
+`house`, `thermometer`, `cart`, `wallet`, `layers` —
 liste dans `src/components/ProjectIcon.tsx`). Sans icône, c'est l'initiale du projet.
 
 Pour ajouter une vraie image (logo, capture, photo de profil) : la déposer dans `public/images/`,

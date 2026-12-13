@@ -1,6 +1,7 @@
 import {
-  BarChart3, Car, Code2, Compass, Database, Flag, Gamepad2, Gauge, Globe, Landmark, Lock,
-  MessageCircle, Monitor, Search, Smartphone, Target, Tent, Tractor, Wrench, type LucideIcon,
+  BarChart3, Car, Code2, Compass, Database, Flag, Gamepad2, Gauge, Globe, House, Landmark, Layers, Lock,
+  MessageCircle, Monitor, Search, ShoppingCart, Smartphone, Target, Tent, Thermometer, Tractor, Wallet, Wrench,
+  type LucideIcon,
 } from 'lucide-react'
 import type { Project } from '../content/types'
 import { SafeImg } from './ui'
@@ -13,7 +14,8 @@ export const projectIcons: Record<string, LucideIcon> = {
   compass: Compass, flag: Flag, lock: Lock, tractor: Tractor, gauge: Gauge, monitor: Monitor,
   car: Car, search: Search, target: Target, tent: Tent, landmark: Landmark, code: Code2,
   smartphone: Smartphone, globe: Globe, gamepad: Gamepad2, database: Database, chart: BarChart3,
-  message: MessageCircle, wrench: Wrench,
+  message: MessageCircle, wrench: Wrench, house: House, thermometer: Thermometer, cart: ShoppingCart,
+  wallet: Wallet, layers: Layers,
 }
 
 const hues = [265, 200, 330, 160, 30, 290, 220]

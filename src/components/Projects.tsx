@@ -110,7 +110,7 @@ export function Projects({ items, title }: { items: Project[]; title: string }) 
 
   return (
     <Section id="projects" eyebrow="Projets" title={title}>
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div className={`grid gap-4 sm:grid-cols-2 ${items.length > 4 ? 'lg:grid-cols-3' : ''}`}>
         {items.map((p, i) => (
           <Reveal key={p.title} delay={(i % 3) * 70} className="h-full">
             <button

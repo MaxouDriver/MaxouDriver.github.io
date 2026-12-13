@@ -28,7 +28,7 @@ function useTheme() {
   return { dark, toggle }
 }
 
-export function Nav({ name }: { name: string }) {
+export function Nav({ name, hasProjects }: { name: string; hasProjects: boolean }) {
   const { dark, toggle } = useTheme()
   const [scrolled, setScrolled] = useState(false)
 
@@ -59,7 +59,7 @@ export function Nav({ name }: { name: string }) {
         </a>
         <div className="flex items-center gap-1">
           <ul className="hidden items-center gap-1 md:flex">
-            {links.map((l) => (
+            {links.filter((l) => hasProjects || l.href !== '#projects').map((l) => (
               <li key={l.href}>
                 <a href={l.href} className="rounded-full px-3 py-2 text-sm text-muted transition-colors hover:text-fg">
                   {l.label}
