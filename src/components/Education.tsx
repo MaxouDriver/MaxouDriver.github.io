@@ -30,7 +30,7 @@ export function Education({ education, languages, interests, title }: Props) {
           </div>
         </Reveal>
 
-        <div className="grid gap-4">
+        <div className="flex flex-col gap-4">
           <Reveal delay={80}>
             <div className="rounded-2xl border border-line bg-card p-6">
               <h3 className="flex items-center gap-2 font-mono text-xs tracking-[0.15em] text-muted uppercase">
@@ -46,8 +46,8 @@ export function Education({ education, languages, interests, title }: Props) {
               </ul>
             </div>
           </Reveal>
-          <Reveal delay={160}>
-            <div className="rounded-2xl border border-line bg-card p-6">
+          <Reveal delay={160} className="flex-1">
+            <div className="h-full rounded-2xl border border-line bg-card p-6">
               <h3 className="flex items-center gap-2 font-mono text-xs tracking-[0.15em] text-muted uppercase">
                 <Heart className="size-4" /> Centres d'intérêt
               </h3>
